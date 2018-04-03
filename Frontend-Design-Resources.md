@@ -14,5 +14,5 @@ Hardly a definitive list - simply a few interesting things discovered or resourc
  - [CSS-Tricks' Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
  - [CSS-Tricks' Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
-## build you some websites
+## build you a sandcastle (website)
  - [Codepen.io](https://codepen.io/) - provides a live environment to experiment in and see changes on the fly as you code in HTML/CSS/JS. Free account provides one 'pen'.
